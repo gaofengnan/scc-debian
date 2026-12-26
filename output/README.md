@@ -1,5 +1,7 @@
 # scc
 
+> Fork of [dariogriffo/scc-debian](https://github.com/dariogriffo/scc-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 **Sloc, Cloc and Code: a very fast, accurate code counter.**
 
 `scc` counts lines of code, blank lines and comments for over 300
